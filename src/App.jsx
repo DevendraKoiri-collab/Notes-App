@@ -83,7 +83,7 @@ const App = () => {
                     {elem.title}
                   </h2>
 
-                  <p className="mt-3 text-gray-700 text-sm break-words overflow-y-auto h-32">
+             <p className="mt-3 text-gray-700 text-sm break-words overflow-y-auto h-32">
                     {elem.description}
                   </p>
                 </div>
